@@ -1,64 +1,71 @@
-# 👋 Hi, I'm Mehmet Ali Tilgen
+# Hi, I'm Mehmet Ali Tilgen 👋
 
-💻 I’m a **Backend Software Engineer** passionate about designing clean, modular, and scalable server-side architectures.  
-🚀 I specialize in **Python**, **Flask**, **FastAPI**, and **Django**, and love building APIs, microservices, and secure backend systems that power modern applications.  
-⚙️ Experienced with **Docker**, **Celery**, **Redis**, and **PostgreSQL**, and capable of deploying distributed systems on **Azure**.  
-📊 I also work on **ETL automation** and **data pipeline orchestration** using **PySpark**, **Airflow**, and **Databricks**, bridging the gap between backend and data engineering.  
-🎓 Currently pursuing a **Master’s in Software Engineering** at İzmir Katip Çelebi University.
+**Backend & Data Engineer** building clean, modular server-side systems and the data pipelines behind them.
 
----
-
-### 🌐 Socials:
-[LinkedIn](https://www.linkedin.com/in/mehmetalitilgen) • [GitHub](https://github.com/mehmetalitilgen) • [Medium](https://medium.com/@mehmet.ali.tilgen)
-
-### 🛠️ Tech Stack:
-**Backend Development**  
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
-
-
-**Infrastructure & Tools**  
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
-
-
-**Data & Automation**  
-![PySpark](https://img.shields.io/badge/-PySpark-EE4C2C?logo=apachespark&logoColor=white)
-![Airflow](https://img.shields.io/badge/-Airflow-017CEE?logo=apacheairflow&logoColor=white)
-![Databricks](https://img.shields.io/badge/-Databricks-FF3621?logo=databricks&logoColor=white)
+- 🔧 I build APIs and microservices with **Python** (FastAPI, Flask) and **Go**
+- 📊 At **Invent AI**, I run and maintain **Airflow** & **Databricks** pipelines for 35+ clients
+- ☁️ I work on **Azure** and **AWS S3**, with **PySpark** for large-scale data processing
+- 🏗️ Civil engineer by training, software engineer by trade: currently doing an **MSc in Software Engineering** at İzmir Katip Çelebi University
 
 ---
 
-### 💼 Professional Focus:
-- 🧩 **API & Microservice Design** (Flask, FastAPI, Django)
-- ⚙️ **Backend Architecture** (Celery, Redis, Docker, Azure)
-- 🗃️ **Database Management** (PostgreSQL, MongoDB)
-- 🔄 **Automation & ETL Integration** (Airflow, PySpark, Databricks)
-- 🧪 **Testing & CI/CD** (Pytest, GitHub Actions, modular design)
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
+**Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Data Engineering**
+
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+
+**Cloud & Tools**
+
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats:
-![Mehmet's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mehmetalitilgen&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mehmetalitilgen&layout=compact&theme=tokyonight)
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**dpiprisma**](https://github.com/mehmetalitilgen/dpiprisma) | CLI tool that diagnoses DPI and network-level blocking | Go |
+| [**HAWKNOX**](https://github.com/mehmetalitilgen/HAWKNOX) | Security scanner built on a microservices architecture | Python, Flask |
 
 ---
 
+## 💼 What I Work On
 
-<!--
-**mehmetalitilgen/mehmetalitilgen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **API & microservice design**: FastAPI, Flask, Go
+- **Data pipelines & ETL**: Airflow orchestration, PySpark jobs on Databricks
+- **Cloud storage & infrastructure**: Azure, AWS S3, Docker
+- **Production operations**: monitoring, debugging, and maintaining pipelines across many clients
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mehmetalitilgen&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehmetalitilgen&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mehmetalitilgen)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@mehmet.ali.tilgen)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mehmetalitilgen)
